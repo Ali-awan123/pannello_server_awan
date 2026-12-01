@@ -1,0 +1,17 @@
+
+.container {
+  background-color: lightblue;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+h1 {
+  color: darkblue;
+  font-size: 28px;
+}
+
+li {
+  color: black;
+  margin-bottom: 10px;
+}

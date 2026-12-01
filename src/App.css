@@ -1,0 +1,57 @@
+
+.container {
+  background-color: lightblue;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+h1 {
+  color: darkblue;
+  font-size: 28px;
+}
+
+.counter {
+  background-color: white;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+button {
+  padding: 8px 15px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.tasks {
+  background-color: white;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+li {
+  color: black;
+  margin-bottom: 10px;
+}
+
+.domotica {
+  background-color: white;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+.interruttore {
+  background-color: lightyellow;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 8px;
+}
+
+.materie {
+  background-color: white;
+  padding: 15px;
+  border-radius: 10px;
+}
